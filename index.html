@@ -2,61 +2,119 @@
 <html lang="zh">
 <head>
   <meta charset="UTF-8">
-  <title>我的自我介绍</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>芮宜斌 · 个人主页</title>
   <style>
-    /* 下面这段是 CSS,负责好看 */
     body {
-      font-family: sans-serif;
+      font-family: -apple-system, "PingFang SC", sans-serif;
       background: #f1efe8;
-      display: flex;
-      justify-content: center;
+      color: #2c2c2a;
+      margin: 0;
       padding: 40px 16px;
+      line-height: 1.7;
     }
-    .card {
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
       background: white;
-      border-radius: 12px;
+      border-radius: 16px;
       overflow: hidden;
-      width: 320px;
-      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
     }
     .header {
       background: #185FA5;
-      text-align: center;
-      padding: 28px 20px;
+      color: white;
+      padding: 40px 36px;
     }
-    .avatar {
-      width: 60px; height: 60px;
-      border-radius: 50%;
-      background: white; color: #185FA5;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 22px; margin: 0 auto 10px;
+    .header h1 { margin: 0 0 6px; font-size: 28px; }
+    .header .role { color: #b5d4f4; font-size: 15px; margin: 0 0 4px; }
+    .header .meta { color: #b5d4f4; font-size: 13px; margin: 0; }
+    .content { padding: 32px 36px; }
+    .section { margin-bottom: 28px; }
+    .section h2 {
+      font-size: 17px;
+      color: #185FA5;
+      border-bottom: 2px solid #e6f1fb;
+      padding-bottom: 6px;
+      margin: 0 0 14px;
     }
-    .header h1 { color: white; margin: 0; font-size: 20px; }
-    .header p { color: #b5d4f4; margin: 4px 0 0; font-size: 13px; }
-    .body { padding: 20px; text-align: center; }
+    .item { margin-bottom: 14px; }
+    .item .top {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .item .title { font-weight: 600; }
+    .item .date { color: #888780; font-size: 13px; }
+    .item .sub { color: #5f5e5a; font-size: 14px; }
     .tags span {
       display: inline-block;
-      background: #e6f1fb; color: #185fa5;
-      padding: 5px 14px; border-radius: 20px;
-      font-size: 13px; margin: 4px;
+      background: #e6f1fb;
+      color: #185fa5;
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin: 4px 6px 4px 0;
     }
   </style>
 </head>
 <body>
-  <!-- 下面这段是 HTML,负责内容 -->
-  <div class="card">
+  <div class="container">
     <div class="header">
-      <div class="avatar">张</div>
       <h1>芮宜斌</h1>
-      <p>Web 产品经理</p>
+      <p class="role">产品企划 / 市场分析 / 产品运营</p>
+      <p class="meta">合肥 · moyuyibin@gmail.com</p>
     </div>
-    <div class="body">
-      <p>你好,我是一名正在学习做网页的上班族。</p>
-      <div class="tags">
-        <span>篮球</span>
-        <span>AI学习</span>
-        <span>思考</span>
+    <div class="content">
+
+      <div class="section">
+        <h2>关于我</h2>
+        <p>语言学硕士,现任白家电海外产品经理。擅长产品组合规划、市场与竞品分析,有海外市场拓展与跨团队协作经验。</p>
       </div>
+
+      <div class="section">
+        <h2>教育经历</h2>
+        <div class="item">
+          <div class="top"><span class="title">香港城市大学 · 语言学硕士</span><span class="date">2024.09 - 2025.06</span></div>
+        </div>
+        <div class="item">
+          <div class="top"><span class="title">东南大学 · 日语本科</span><span class="date">2020.09 - 2024.06</span></div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>工作经历</h2>
+        <div class="item">
+          <div class="top"><span class="title">TCL实业 · 海外产品经理</span><span class="date">2025.07 - 至今</span></div>
+          <p class="sub">负责欧洲区域白家电产品组合规划,推进新品开发与产品生命周期管理,主导 SKU 效率优化(效率提升 20%)。</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>项目经历</h2>
+        <div class="item">
+          <div class="top"><span class="title">立式冷柜开发</span><span class="date">2025.10 - 2026.02</span></div>
+          <p class="sub">提出单门组合柜开发方案,完善冷柜产品矩阵,项目成功获取年约 10000 台订单。</p>
+        </div>
+        <div class="item">
+          <div class="top"><span class="title">Mega Combi 导入项目</span><span class="date">2025.09 - 2026.03</span></div>
+          <p class="sub">导入大容积 Combi 产品,推进采购与交付,获得年预测订单 20000 台。</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>技能</h2>
+        <div class="tags">
+          <span>产品路线图</span>
+          <span>市场 / 竞品分析</span>
+          <span>经营分析</span>
+          <span>Excel · PPT · Word</span>
+          <span>雅思 7 分</span>
+          <span>英语 CET-6</span>
+          <span>日语</span>
+        </div>
+      </div>
+
     </div>
   </div>
 </body>
