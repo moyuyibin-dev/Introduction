@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>我的自我介绍</title>
+  <style>
+    /* 下面这段是 CSS,负责好看 */
+    body {
+      font-family: sans-serif;
+      background: #f1efe8;
+      display: flex;
+      justify-content: center;
+      padding: 40px 16px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      width: 320px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+    .header {
+      background: #185FA5;
+      text-align: center;
+      padding: 28px 20px;
+    }
+    .avatar {
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      background: white; color: #185FA5;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; margin: 0 auto 10px;
+    }
+    .header h1 { color: white; margin: 0; font-size: 20px; }
+    .header p { color: #b5d4f4; margin: 4px 0 0; font-size: 13px; }
+    .body { padding: 20px; text-align: center; }
+    .tags span {
+      display: inline-block;
+      background: #e6f1fb; color: #185fa5;
+      padding: 5px 14px; border-radius: 20px;
+      font-size: 13px; margin: 4px;
+    }
+  </style>
+</head>
+<body>
+  <!-- 下面这段是 HTML,负责内容 -->
+  <div class="card">
+    <div class="header">
+      <div class="avatar">张</div>
+      <h1>张三</h1>
+      <p>Web 前端学习者</p>
+    </div>
+    <div class="body">
+      <p>你好,我是一名正在学习做网页的上班族。</p>
+      <div class="tags">
+        <span>读书</span>
+        <span>跑步</span>
+        <span>写代码</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
